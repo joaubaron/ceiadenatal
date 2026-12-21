@@ -7,7 +7,8 @@ var UNIDADES = {
   colher: ['colher de sopa', 'colheres de sopa'],
   un: ['unidade', 'unidades'], dente: ['dente', 'dentes'],
   punhado: ['punhado', 'punhados'], pao: ['pão', 'pães'],
-  pacote: ['pacote', 'pacotes'], garrafa: ['garrafa', 'garrafas']
+  pacote: ['pacote', 'pacotes'], garrafa: ['garrafa', 'garrafas'],
+  ramo: ['ramo', 'ramos']
 };
 
 var RECEITAS = {
@@ -34,7 +35,7 @@ var RECEITAS = {
       { n: 'Favo de mel', q: 1, u: 'un', obs: 'um pedaço', c: 'Mercearia' },
       { n: 'Nozes', q: 50, u: 'g', c: 'Mercearia' },
       { n: 'Biscoitos', q: 1, u: 'pacote', obs: 'tipo água e sal', c: 'Mercearia' },
-      { n: 'Alecrim fresco', q: 2, u: 'un', obs: 'para enfeitar', c: 'Hortifrúti' }
+      { n: 'Alecrim fresco', q: 2, u: 'ramo', obs: 'para enfeitar', c: 'Hortifrúti' }
     ] },
   3: { nome: 'Bruschetta de Pera e Gorgonzola', preco: 'R$ 50,00',
     passos: ['Ligue o forno a 180 °C. Corte o pão em fatias, coloque numa assadeira, regue com azeite e leve ao forno por 5 minutos, até ficar crocante.', 'Tire do forno e coloque a pera fatiada fina e o gorgonzola em pedaços sobre cada fatia.', 'Espalhe as nozes picadas.', 'Volte ao forno por mais 5 minutos, até o queijo derreter.', 'Tire do forno e finalize com folhas de manjericão fresco por cima, na hora de servir.'],
@@ -55,7 +56,7 @@ var RECEITAS = {
       { n: 'Manteiga', q: 4, u: 'colher', obs: '2 colheres no molho e 2 no purê', c: 'Frios e laticínios' },
       { n: 'Batata baroa', q: 1000, u: 'g', obs: 'para o purê', c: 'Hortifrúti' },
       { n: 'Leite de coco', q: 200, u: 'ml', obs: 'para o purê', c: 'Mercearia' },
-      { n: 'Alecrim fresco', q: 5, u: 'un', obs: 'para decorar', c: 'Hortifrúti' },
+      { n: 'Alecrim fresco', q: 5, u: 'ramo', obs: 'para decorar', c: 'Hortifrúti' },
       { n: 'Sal', q: null, c: 'Mercearia' }
     ] },
   6: { nome: 'Vagem Salteada', preco: 'R$ 40,00',
