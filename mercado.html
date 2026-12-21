@@ -276,7 +276,7 @@ outline: 2px solid var(--dourado);
 outline-offset: 2px;
 }
 
-.item-lista .texto { display: flex; flex-direction: column; }
+.item-lista .texto { display: flex; flex-direction: column; flex: 1; min-width: 0; }
 
 .item-lista .usado {
 font-family: 'Montserrat', Arial, sans-serif;
@@ -287,7 +287,8 @@ color: var(--texto-claro);
 .item-lista .qtd {
 font-weight: 600;
 text-align: right;
-max-width: 50%;
+white-space: nowrap;
+flex: none;
 }
 
 .item-lista.feito .texto,
