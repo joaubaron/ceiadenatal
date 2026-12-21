@@ -29,6 +29,7 @@ var RECEITAS = {
     itens: [
       { n: 'Queijo brie', q: 150, u: 'g', c: 'Frios e laticínios' },
       { n: 'Queijo gouda', q: 150, u: 'g', c: 'Frios e laticínios' },
+      { n: 'Queijo provolone', q: 150, u: 'g', c: 'Frios e laticínios' },
       { n: 'Salames', q: 150, u: 'g', c: 'Frios e laticínios' },
       { n: 'Frutas frescas', q: 300, u: 'g', obs: 'roxas e verdes', c: 'Hortifrúti' },
       { n: 'Mel', q: 3, u: 'colher', c: 'Mercearia' },
