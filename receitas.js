@@ -35,7 +35,7 @@ var RECEITAS = {
       { n: 'Mel', q: 3, u: 'colher', c: 'Mercearia' },
       { n: 'Favo de mel', q: 1, u: 'un', obs: 'um pedaço', c: 'Mercearia' },
       { n: 'Nozes', q: 50, u: 'g', c: 'Mercearia' },
-      { n: 'Biscoitos', q: 2, u: 'pacotes', obs: 'tipo água e sal', c: 'Mercearia' },
+      { n: 'Biscoitos', q: 2, u: 'pacote', obs: 'tipo água e sal', c: 'Mercearia' },
       { n: 'Alecrim fresco', q: 2, u: 'ramo', obs: 'para enfeitar', c: 'Hortifrúti' }
     ] },
   3: { nome: 'Bruschetta de Pera e Gorgonzola', preco: 'R$ 50,00',
