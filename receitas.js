@@ -41,7 +41,7 @@ var RECEITAS = {
   3: { nome: 'Bruschetta de Pera e Gorgonzola', preco: 'R$ 50,00',
     passos: ['Ligue o forno a 180 °C. Corte o pão em fatias, coloque numa assadeira, regue com azeite e leve ao forno por 5 minutos, até ficar crocante.', 'Tire do forno e coloque a pera fatiada fina e o gorgonzola em pedaços sobre cada fatia.', 'Espalhe as nozes picadas.', 'Volte ao forno por mais 5 minutos, até o queijo derreter.', 'Tire do forno e finalize com folhas de manjericão fresco por cima, na hora de servir.'],
     itens: [
-      { n: 'Pão italiano', q: 1, u: 'pao', obs: 'cerca de 10 fatias', c: 'Mercearia' },
+      { n: 'Tostitos', q: 1, u: 'saco', obs: 'cerca de 10 fatias', c: 'Mercearia' },
       { n: 'Azeite', q: 2, u: 'colher', c: 'Mercearia' },
       { n: 'Pera', q: 2, u: 'un', c: 'Hortifrúti' },
       { n: 'Gorgonzola', q: 150, u: 'g', c: 'Frios e laticínios' },
