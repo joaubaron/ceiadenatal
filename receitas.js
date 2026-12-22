@@ -8,7 +8,7 @@ var UNIDADES = {
   un: ['unidade', 'unidades'], dente: ['dente', 'dentes'],
   punhado: ['punhado', 'punhados'], pao: ['pão', 'pães'],
   pacote: ['pacote', 'pacotes'], garrafa: ['garrafa', 'garrafas'],
-  ramo: ['ramo', 'ramos']
+  ramo: ['ramo', 'ramos'], saco: ['saco', 'sacos']
 };
 
 var RECEITAS = {
