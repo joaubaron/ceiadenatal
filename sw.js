@@ -1,4 +1,4 @@
-const CACHE_VERSION = '23.12.2026-2318';
+const CACHE_VERSION = '23.12.2026-2319';
 const CACHE_PREFIX = 'ceiadenatal-';
 const CACHE = CACHE_PREFIX + CACHE_VERSION;
 const BASE = '/ceiadenatal/';
