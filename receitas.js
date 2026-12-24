@@ -41,7 +41,7 @@ var RECEITAS = {
   3: { nome: 'Tostitos com Pera e Gorgonzola', preco: 'R$ 50,00',
     passos: ['Amasse o gorgonzola com o cream cheese e o azeite até virar um patê.', 'Arrume os Tostitos numa travessa.', 'Coloque um pouco de patê e uma fatia fina de pera sobre cada um.', 'Espalhe as nozes picadas e o manjericão. Sirva na hora.'],
     itens: [
-      { n: 'Tostitos', q: 1, u: 'saco', c: 'Mercearia' },
+      { n: 'Tostitos', q: 2, u: 'saco', c: 'Mercearia' },
       { n: 'Gorgonzola', q: 150, u: 'g', c: 'Frios e laticínios' },
       { n: 'Cream cheese', q: 3, u: 'colher', c: 'Frios e laticínios' },
       { n: 'Azeite', q: 1, u: 'colher', c: 'Mercearia' },
